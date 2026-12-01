@@ -1,0 +1,87 @@
+[
+  {
+    "name": "bug",
+    "description": "Подтверждённая ошибка",
+    "color": "d73a4a"
+  },
+  {
+    "name": "needs-triage",
+    "description": "Новый репорт, ещё не проверен",
+    "color": "ededed"
+  },
+  {
+    "name": "needs-info",
+    "description": "Не хватает данных для воспроизведения",
+    "color": "d876e3"
+  },
+  {
+    "name": "confirmed",
+    "description": "Ошибка воспроизведена",
+    "color": "0e8a16"
+  },
+  {
+    "name": "in-progress",
+    "description": "Взято в работу",
+    "color": "1d76db"
+  },
+  {
+    "name": "wontfix",
+    "description": "Не будет исправляться; причина указана в комментарии",
+    "color": "ffffff"
+  },
+  {
+    "name": "duplicate",
+    "description": "Дубликат другого issue",
+    "color": "cfd3d7"
+  },
+  {
+    "name": "priority: critical",
+    "description": "Продукт или ключевая функция недоступны",
+    "color": "b60205"
+  },
+  {
+    "name": "priority: high",
+    "description": "Серьёзно мешает пользоваться",
+    "color": "d93f0b"
+  },
+  {
+    "name": "priority: medium",
+    "description": "Заметная ошибка, есть обходной путь",
+    "color": "fbca04"
+  },
+  {
+    "name": "priority: low",
+    "description": "Косметическая проблема",
+    "color": "c2e0c6"
+  },
+  {
+    "name": "syne web",
+    "description": "Сайт, личный кабинет и веб-интерфейс Syne",
+    "color": "1d76db"
+  },
+  {
+    "name": "syne cloud",
+    "description": "Облачное хранилище и сервисы Syne Cloud",
+    "color": "1d76db"
+  },
+  {
+    "name": "syne mobile",
+    "description": "Мобильное приложение Syne для iOS и Android",
+    "color": "1d76db"
+  },
+  {
+    "name": "syne study",
+    "description": "Приложение Syne Study для студентов и преподавателей",
+    "color": "1d76db"
+  },
+  {
+    "name": "syne server",
+    "description": "Сервер организации и его администрирование",
+    "color": "1d76db"
+  },
+  {
+    "name": "syne desktop",
+    "description": "Настольный клиент Syne Cloud",
+    "color": "1d76db"
+  }
+]
